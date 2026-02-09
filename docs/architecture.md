@@ -1,0 +1,1 @@
+The auditor enforces privacy hygiene by allowlisting proof fields and rejecting unexpected keys. This prevents accidental inclusion of raw sensitive inputs in stored evidence. A defense-in-depth check may also flag suspicious field names if they appear as JSON keys; policy identifiers (predicate IDs) are not treated as leakage.
